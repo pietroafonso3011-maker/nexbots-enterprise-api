@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "name": "Ticket Tool",
+    "description": "Sistema profissional de tickets",
+    "avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+    "invite": "https://discord.com",
+    "tags": [
+      "tickets",
+      "support"
+    ],
+    "votes": 92522,
+    "premium": true,
+    "verified": true,
+    "createdAt": 123456789
+  },
+  {
+    "id": "2",
+    "name": "Music Pro",
+    "description": "M\u00fasica 24h para servidores",
+    "avatar": "https://cdn.discordapp.com/embed/avatars/1.png",
+    "invite": "https://discord.com",
+    "tags": [
+      "music",
+      "audio"
+    ],
+    "votes": 72112,
+    "premium": false,
+    "verified": true,
+    "createdAt": 123456789
+  }
+]
